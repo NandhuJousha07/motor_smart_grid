@@ -1,9 +1,9 @@
 # EG Smart GRID — Deployment Kit
 
-**Release:** November 2026 · Version 2 · 15 – 30 November 2026 (Version 1: 03 – 14 November 2026)
+**Release:** December 2026 · Version 1 · 01 – 31 December 2026
 **States:** Tamil Nadu, Kerala, Karnataka, Andhra Pradesh & Telangana
-**Rates (November V2):** 4,453 from 23 insurers (TN 1,112 · KL 659 · KA 1,014 · AP-TS 1,668)
-**Also inside:** October 2026 Versions 1–3, under the "GRID month" selector (October V3 now ends 02-11-2026)
+**Rates (December V1):** 4,439 from 23 insurers (TN 1,108 · KL 659 · KA 1,011 · AP-TS 1,661)
+**Also inside:** November 2026 Versions 1–2 and October 2026 Versions 1–3, under the "GRID month" selector. Until 30-11-2026 the page opens November Version 2; from 01-12-2026 it opens December Version 1 by itself.
 
 Start here, then follow `DEPLOYMENT_GUIDE.md`.
 

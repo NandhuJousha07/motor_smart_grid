@@ -1,3 +1,16 @@
+# Sources — December 2026 Version 1
+
+| Insurer | Source received |
+|---|---|
+| Magma | Comprehensive_Grid-Dec_26-Key_Broking_Circulation.xlsx (>3 to <=5 lakh) + SATP_Grid_Dec_26_Circulation.xlsb (<=2 Lacs) |
+| TATA AIG | TATA_AIG_EG_GRID_Dec26_South_V3.xlsx (Pay sheet); Private Car and TN School Bus (approved 61%) continued from November |
+| Shriram | DEC26_BROKER_GRID.xlsx + DEC26_2W_NEWROLLOVER.xlsx |
+| SBI | November grid continued; Misc-D (Tractor / Harvester) declined for Comp and TP in Tamil Nadu (SBI discount grid screenshot, 30 Nov 2026); AP-TS Misc-D removed until SBI confirms |
+
+All other insurers: November 2026 Version 2 carried unchanged.
+
+---
+
 # Sources — November 2026 Version 1
 
 This release was built in the "Farzan - Smart GRID" project from the insurers' November grids (payables only).

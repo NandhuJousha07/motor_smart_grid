@@ -1,10 +1,10 @@
 {
   "product": "EG Smart GRID",
-  "version": "November 2026 - Version 2",
-  "period": "15 – 30 November 2026",
-  "publishedMonth": "November 2026",
-  "revisionNote": "Kshema revised Two-Wheeler terms for Rest of Karnataka; SBI revised Two-Wheeler, PCV Auto and Private Car SATP terms for Tamil Nadu & Kerala",
-  "source": "Smart GRID project data (November 2026 V2)",
+  "version": "December 2026 - Version 1",
+  "period": "01 – 31 December 2026",
+  "publishedMonth": "December 2026",
+  "revisionNote": "December GRID: Magma, TATA AIG, Shriram and SBI updated; other insurers continued from November Version 2",
+  "source": "Smart GRID project data (December 2026 V1)",
   "versions": [
     {
       "name": "Smart Grid October 2026 - Version 1",
@@ -30,27 +30,30 @@
       "name": "Smart Grid November 2026 - Version 2",
       "dates": "15-11-2026 to 30-11-2026",
       "rates": 4453
+    },
+    {
+      "name": "Smart Grid December 2026 - Version 1",
+      "dates": "01-12-2026 to 31-12-2026",
+      "rates": 4439
     }
   ],
-  "builtAt": "2026-11-16T12:59:32+00:00",
+  "builtAt": "2026-11-30T23:08:38+05:30",
   "states": [
     "TN",
     "KL",
     "KA",
     "AP-TS"
   ],
-  "totalRates": 4453,
+  "totalRates": 4439,
   "ratesByState": {
-    "TN": 1112,
+    "TN": 1108,
     "KL": 659,
-    "KA": 1014,
-    "AP-TS": 1668
+    "KA": 1011,
+    "AP-TS": 1661
   },
   "insurers": 23,
   "changeLabels": {
-    "Decreased": 448,
-    "Increased": 218,
-    "Newly added GRID": 402,
-    "Mixed": 23
+    "Increased": 11,
+    "Decreased": 12
   }
 }

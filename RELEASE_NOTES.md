@@ -1,5 +1,19 @@
 # Release Notes — EG Smart GRID
 
+## December 2026 · Version 1, build 36 — 30 Nov 2026 (December GRID)
+
+Option B: replace `data/grid-data.json` only (page files unchanged except the masthead fallback date in `index.html`). Option A: replace the single HTML file.
+
+- **New month: Smart Grid December 2026 – Version 1, 01-12-2026 to 31-12-2026.** The page opens it automatically from 01 December; November Versions 1–2 move under the "GRID month" selector (November V2 keeps its dates, 15–30 Nov).
+- **Magma** — December Comprehensive GRID (>3 to ≤5 lakh slab) and SATP GRID (≤2 lakh slab). Changes against November V2: AP-TS TL5 LCV up to 2500 54.00 → 51.00; AP-TS TL3 MCV 7501–12000 22.50 → 17.00; Karnataka KA1 MCV 12001–20000 (5 years and above) 22.00 → 20.00; Karnataka Taxi KA2 & KA7 12.00 → 10.00; Karnataka Private Car Package KA3 lowered 1.00–2.00 (e.g. Diesel with NCB 17.50 → 15.50); Private Car SATP lowered (KA3 Diesel above 1500CC 37.00 → 35.00; AP-TS TL1 Petrol above 1500CC 36.00 → 31.00; AP-TS AP Diesel above 1500CC 24.00 → 19.00). Everything else unchanged.
+- **TATA AIG** — December South EG GRID (V3); commercial and Two-Wheeler rates are the same as November. Tamil Nadu School Bus: the approved 61.00 (all TN RTOs, above 12 seats) continues (TATA AIG approval). Private Car lines continue from November.
+- **Shriram** — December broker grid (w.e.f. 1st Dec): Tamil Nadu LCV up to 2805 Metro 47.00 → 48.00; Tamil Nadu PCV 3W other than diesel Renewal 45.00 → 46.00 and New 44.00 → 45.00 (TP unchanged); Kerala LCV up to 2500 48.50 → 51.00 and 2501–2805 46.00 → 48.00; Karnataka PCV 3W other than diesel, other than Bangalore 45.00 → 47.00. Kerala MCV 12001–20000 and HCV 20001–42500 now P & L: TP 21.00 added (was NA), and the 12001–20000 age band is "Upto 15 years & Upto 25 Years for STP". Tamil Nadu PCV 3W other than diesel: Chennai RTO codes allow discount up to 80% (rest of TN 70%). Private Car SATP age bands: AP and TS petrol 4–20 years, Kerala petrol 4–25 years (rates unchanged). Two-Wheeler grid unchanged.
+- **SBI** — November grid continues; **Misc-D Agricultural Tractor and Harvester declined in Tamil Nadu (Comprehensive and TP)** and **removed for AP-TS until SBI confirms** — 10 lines removed.
+- All other insurers continue from November Version 2.
+- **"What's changed" running banner** for December Version 1 lists the Magma, Shriram and SBI changes by state (also on the Capivision and POSP pages).
+- Change labels compare December V1 with November V2: Increased 11 · Decreased 12.
+- December V1: 4,439 rates (TN 1,108 · KL 659 · KA 1,011 · AP-TS 1,661).
+
 ## November 2026 · Version 2, build 35 — 16 Nov 2026 (5+5 Two-Wheeler removed)
 
 Option B: replace `data/grid-data.json` only. Option A: replace the single HTML file.

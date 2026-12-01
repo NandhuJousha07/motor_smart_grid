@@ -3,7 +3,7 @@
 ## 1. Before you start
 
 1. Verify the files: `sha256sum -c checksums.sha256` (Linux/macOS) or `Get-FileHash` in PowerShell — all lines must say OK.
-2. Read `manifest.json` and confirm version **November 2026 - Version 1**, period **03 – 30 November 2026**.
+2. Read `manifest.json` and confirm version **December 2026 - Version 1**, period **01 – 31 December 2026**.
 3. Pick a URL, e.g. `https://<your-portal>/smart-grid/`.
 
 ## 2. Option B — split build (recommended)
