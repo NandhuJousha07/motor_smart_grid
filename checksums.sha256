@@ -1,10 +1,10 @@
 bafd8e1c8bb259a7013b20d736c3e3a147985c71839584ceb4abc6c11404b3ba  ./DEPLOYMENT_GUIDE.md
 83125626ebccdd507ec5982f0d9e6abbcd6e0c89dd70d2df26c0a615b7a835dc  ./README.md
-7b31502e79f86eb7ac27120a052dbe6929942cbc159173eb3d40149a2af49596  ./RELEASE_NOTES.md
+57d2db7127cba599109fba2f44f821772d8c05f2a0b1a016e0178ea9c60d2054  ./RELEASE_NOTES.md
 50bfe4ab2dce22b6e3b58a0e4bb35eb74657acfef7b82108b9cbede2f9061889  ./UAT_CHECKLIST.md
 dbbba431af0c1a3aaa4e5008a8ca8b3867e1c8f70a14baa0bb6d86face587cab  ./api/visitor-counter.js
 8dde49634a57702e0202bb6b723f8528f7c7459f4eaecc0d022a9200bf4a9e56  ./embed/portal-embed-snippet.html
-264dc37e2fc646a5007394f3f5356849fcc0a6fca62da843befbfcdfbba3f267  ./manifest.json
+108d4110ead02072ecb6450f13d8ac8592e0bc51b493ba4f233c39d297c7ef67  ./manifest.json
 e7739422128422c1d43cd0991eddea30d9f4e224af7235973aa93c2e8936ff18  ./monthly-update/README.md
 1e9021e3eeb2efa9b95a4d0e8688d007115a2e1bcf57bc5adcae6352b1a2adc3  ./monthly-update/build.py
 fc3dd5f55e98768622cc3cce8ff8a1ea7b273a40255ff701e4330c3cc3bf397b  ./monthly-update/corrections_Oct2026.json
@@ -15,12 +15,12 @@ ff87613427b090157277903852fb00e8159deb446379a799fd7b6b70803d2657  ./monthly-upda
 fa9f18d4bdf88a1b44c757b05a2c612f9e577a011b19533d2256b9f0f7b29f4f  ./monthly-update/requirements.txt
 bf6d305d51c16891bc3701ffe0aae4144fbd4d7773e7c5d307bb0d8eec8331a9  ./monthly-update/template.html
 dbbba431af0c1a3aaa4e5008a8ca8b3867e1c8f70a14baa0bb6d86face587cab  ./option-A-single-file/api/visitor-counter.js
-24ea5233055775c55937b56d092e399502821e3640320c553d83726ca4e885d0  ./option-A-single-file/motor-smart-grid.html
+7039469df6cb757347b4ba76aade6bfd562e6f2fb2c4c2003de2f20bd3117a63  ./option-A-single-file/motor-smart-grid.html
 78bcb012868cdd418e52cebdf06a388c9a56fc5002d264005b99eeb134a2066a  ./option-A-single-file/visitor-counter.php
 dbbba431af0c1a3aaa4e5008a8ca8b3867e1c8f70a14baa0bb6d86face587cab  ./option-B-split/api/visitor-counter.js
 950eaa8f40b0a4d26b2f8f7e28d861e1161f1196a34d792d4b03150ed25e4c96  ./option-B-split/assets/app.js
 9f40ea91e1fb2ee1f763d2c06011e588c769d996decedb014f892c9957af9be1  ./option-B-split/assets/styles.css
-0bd88c2f3d418d074882c0f9a70f74377cedbd876f8ce039ebd6b2f48a66cc8a  ./option-B-split/data/grid-data.json
+5cbf4ad88a1e41f1cc393ab476338f0e4fc86c2f16b69d37989798e6f365ec4a  ./option-B-split/data/grid-data.json
 48ed8469cec64ba84eca61954c34e46f9a1e11dcc8652e21aebbcebf1181d074  ./option-B-split/index.html
 78bcb012868cdd418e52cebdf06a388c9a56fc5002d264005b99eeb134a2066a  ./option-B-split/visitor-counter.php
 78ea8a648c980b131c8e78e3f130ee85a460a26734702b89bc758e222e0eedfc  ./server-config/apache.htaccess

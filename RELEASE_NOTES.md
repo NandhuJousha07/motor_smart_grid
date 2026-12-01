@@ -1,5 +1,13 @@
 # Release Notes — EG Smart GRID
 
+## December 2026 · Version 1, build 37 — 01 Dec 2026 (IndusInd School Bus)
+
+Option B: replace `data/grid-data.json` only. Option A: replace the single HTML file.
+
+- **IndusInd (Reliance) School Bus revised to 61.00 (Package & TP) in all four states** (TN was 68.50; KL, KA, AP-TS were 70.00). Labelled ▼ Decreased against November V2.
+- **POSP Special Offer on IndusInd School Bus withdrawn.**
+- Added to the December Version 1 "What's changed" banner. Capivision and POSP pages updated the same way.
+
 ## December 2026 · Version 1, build 36 — 30 Nov 2026 (December GRID)
 
 Option B: replace `data/grid-data.json` only (page files unchanged except the masthead fallback date in `index.html`). Option A: replace the single HTML file.
