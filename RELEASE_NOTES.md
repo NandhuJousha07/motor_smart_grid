@@ -1,5 +1,27 @@
 # Release Notes — EG Smart GRID
 
+## December 2026 · Version 1, build 51 — 02 Dec 2026 (Insurer "Clear selection" on top)
+
+Page update (data unchanged from build 48).
+
+- In the insurer dropdown, "Clear selection" now sits at the top, just under the search box, and stays visible while scrolling the list. It is greyed out when no insurer is ticked.
+
+## December 2026 · Version 1, build 50 — 02 Dec 2026 (Guide follows state & "All segments")
+
+Page update (data unchanged from build 48).
+
+- Choosing "All segments" after a segment brings back the guide page (no full list).
+- The guide heading, the "Showing" line, the rate count and the segment tiles follow the selected state (e.g. "Maharashtra — choose a segment to see the GRID").
+- "Clear filters" keeps the selected state and returns to its guide.
+
+## December 2026 · Version 1, build 49 — 02 Dec 2026 (Landing guide & segment selection)
+
+Page update (replace the page / app files; data unchanged from build 48).
+
+- The page now opens with a short "how to use" guide instead of the full list: choose the state, then a segment (from the dropdown or the segment tiles showing insurers and rates for that state).
+- Selecting a segment shows only that segment. The segment dropdown starts at "Select segment"; "All segments" lists everything for the state. Choosing an insurer or typing a search also shows results directly.
+- "Clear filters" returns to the guide.
+
 ## December 2026 · Version 1, build 48 — 02 Dec 2026 (Royal Sundaram RTO mapping)
 
 Data-only update (replace `data/grid-data.json`, or the single-file page).

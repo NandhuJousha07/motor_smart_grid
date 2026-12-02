@@ -382,14 +382,14 @@ function startGrid(DATA){
       : stateScoped;
     var segCounts = {};
     segScope.forEach(function(r){ segCounts[r.sec] = (segCounts[r.sec]||0) + 1; });
-    if (selectedSegment && !segCounts[selectedSegment]) selectedSegment = '';
+    if (selectedSegment && selectedSegment !== '*' && !segCounts[selectedSegment]) selectedSegment = '';
     var segOptions = order.filter(function(o){ return segCounts[o.key]; })
       .map(function(o){ return { value: o.key, label: o.title + ' (' + segCounts[o.key] + ')' }; });
     renderSegmentPanel(segOptions);
     updateSegmentButtonLabel();
 
     // Insurer options: scoped by state + selected segment — not by insurer itself.
-    var compScope = selectedSegment ? stateScoped.filter(function(r){ return r.sec === selectedSegment; }) : stateScoped;
+    var compScope = (selectedSegment && selectedSegment !== '*') ? stateScoped.filter(function(r){ return r.sec === selectedSegment; }) : stateScoped;
     var insurers = Array.from(new Set(compScope.map(function(r){ return r.company; })))
       .sort(function(a,b){ return a.localeCompare(b); });
     // Keep only still-valid selections when the available insurer list changes
@@ -517,7 +517,8 @@ function startGrid(DATA){
   }
 
   function updateSegmentButtonLabel(){
-    if (!selectedSegment){ segBtn.textContent = 'All segments'; return; }
+    if (!selectedSegment){ segBtn.textContent = 'Select segment'; return; }
+    if (selectedSegment === '*'){ segBtn.textContent = 'All segments'; return; }
     var found = order.filter(function(o){ return o.key === selectedSegment; })[0];
     segBtn.textContent = found ? found.title : 'All segments';
   }
@@ -563,9 +564,6 @@ function startGrid(DATA){
       var checked = selectedCompanies.indexOf(c) !== -1 ? ' checked' : '';
       html += '<label><input type="checkbox" value="' + escapeHtml(c) + '"' + checked + '> ' + escapeHtml(c) + '</label>';
     });
-    if (insurers.length){
-      html += '<div class="ms-action" data-action="clear">Clear selection</div>';
-    }
     companyOptionsEl.innerHTML = html;
     // Re-apply whatever is typed in the panel's search box: picking an insurer rebuilds
     // this list, and without this the full list reappeared while "kot" was still typed.
@@ -581,13 +579,21 @@ function startGrid(DATA){
         render();
       });
     });
-    var clearAction = companyOptionsEl.querySelector('.ms-action[data-action="clear"]');
-    if (clearAction){
-      clearAction.addEventListener('click', function(){
-        selectedCompanies = [];
-        populateDependentFilters();
-        render();
-      });
+    var clearTop = document.getElementById('company-clear');
+    if (clearTop){
+      clearTop.hidden = !insurers.length;
+      clearTop.classList.toggle('ms-action-off', !selectedCompanies.length);
+      if (!clearTop._wired){
+        clearTop._wired = true;
+        var doClear = function(){
+          if (!selectedCompanies.length) return;
+          selectedCompanies = [];
+          populateDependentFilters();
+          render();
+        };
+        clearTop.addEventListener('click', doClear);
+        clearTop.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' '){ e.preventDefault(); doClear(); } });
+      }
     }
   }
 
@@ -1520,6 +1526,35 @@ function startGrid(DATA){
     return copy;
   }
 
+  function renderGuide(scope, stName){
+    var counts = {};
+    scope.forEach(function(r){ counts[r.sec] = (counts[r.sec]||0) + 1; });
+    var chips = order.filter(function(o){ return counts[o.key]; }).map(function(o){
+      var ins = {}; scope.forEach(function(r){ if (r.sec === o.key) ins[r.company] = 1; });
+      return '<button type="button" class="guide-chip" data-sec="' + escapeHtml(o.key) + '"><span class="gc-title">' + escapeHtml(o.title) + '</span><span class="gc-meta">' + Object.keys(ins).length + ' insurers \u00B7 ' + counts[o.key] + ' rates</span></button>';
+    }).join('');
+    return '<div class="guide">' +
+      '<h3>' + escapeHtml(stName) + ' \u2014 choose a segment to see the GRID</h3>' +
+      '<ol class="guide-steps">' +
+        '<li><b>State</b> \u2014 pick the state where the vehicle is registered. Showing: <b>' + escapeHtml(stName) + '</b>.</li>' +
+        '<li><b>Segment</b> \u2014 pick the vehicle segment from the dropdown, or tap one below. Only that segment is shown.</li>' +
+        '<li><b>Insurer</b> (optional) \u2014 tick one or more insurers to compare just those.</li>' +
+        '<li><b>Search</b> (optional) \u2014 type an RTO code (e.g. <code>TN07</code>), an insurer or a remark; join keywords with <code>;</code> (e.g. <code>SBI; with nil dep</code>), or use keys like <code>gvw:7500</code>, <code>age&lt;5</code>, <code>fuel:diesel</code>.</li>' +
+      '</ol>' +
+      '<p class="guide-note">In every segment the best payout is ranked first and marked <b>BEST</b>; the top three rows are highlighted. Choose <b>All segments</b> in the dropdown any time to come back to this page.</p>' +
+      (chips ? '<div class="guide-chips">' + chips + '</div>' : '') +
+    '</div>';
+  }
+  function bindGuide(){
+    Array.prototype.forEach.call(resultsEl.querySelectorAll('.guide-chip'), function(b){
+      b.addEventListener('click', function(){
+        selectedSegment = b.getAttribute('data-sec');
+        populateDependentFilters();
+        render();
+        try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch(e){ window.scrollTo(0, 0); }
+      });
+    });
+  }
   function render(){
     // keyed filters (age<12 fuel:diesel rto:TN07 ...) come out first; the rest is the usual search
     var parsedSearch = parseKeyedSearch(searchEl.value.trim());
@@ -1528,7 +1563,7 @@ function startGrid(DATA){
     var qRaw = keyed.length ? parsedSearch.free : searchEl.value.trim();
     var q = qRaw.toLowerCase();
     var stateFilter = stateSel.value;
-    var segFilter = selectedSegment;
+    var segFilter = selectedSegment === '*' ? '' : selectedSegment;
     var compFilter = selectedCompanies; // array — empty means "all insurers"
     var weightQuery = parseWeightQuery(qRaw);
     var isRtoCodeQuery = RTO_CODE_PATTERN.test(qRaw);
@@ -1547,6 +1582,14 @@ function startGrid(DATA){
       sectionTotals[k] = (sectionTotals[k]||0) + 1;
     });
 
+    if (!selectedSegment && !compFilter.length && !searchEl.value.trim()){
+      var stName = (states.filter(function(s){ return s.code === stateFilter; })[0] || {}).name || 'All States';
+      countEl.innerHTML = 'Select a segment to view rates \u00B7 <b>' + stateScoped.length + '</b> rates available in ' + escapeHtml(stName);
+      resultsEl.innerHTML = renderGuide(stateScoped, stName);
+      bindGuide();
+      try { updateCurrentSectionLabel(); } catch(e){}
+      return;
+    }
     var filtered = ageRecs.filter(function(r){
       if (stateFilter && r.state !== stateFilter) return false;
       if (segFilter && r.sec !== segFilter) return false;

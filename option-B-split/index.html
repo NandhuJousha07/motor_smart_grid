@@ -85,7 +85,7 @@
     <div class="controls-row">
       <select id="filter-state" autocomplete="off"></select>
       <div class="combobox" id="segment-combobox">
-        <button type="button" class="multiselect-btn" id="segment-btn">All segments</button>
+        <button type="button" class="multiselect-btn" id="segment-btn">Select segment</button>
         <div class="multiselect-panel" id="segment-panel" hidden>
           <input type="text" class="ms-search" id="segment-search" placeholder="Type to filter…" autocomplete="off">
           <div class="ms-options" id="segment-options"></div>
@@ -95,6 +95,7 @@
         <button type="button" class="multiselect-btn" id="company-btn">All insurers</button>
         <div class="multiselect-panel" id="company-panel" hidden>
           <input type="text" class="ms-search" id="company-search" placeholder="Type to filter…" autocomplete="off">
+          <div class="ms-action ms-action-top" id="company-clear" role="button" tabindex="0">Clear selection</div>
           <div class="ms-options" id="company-options"></div>
         </div>
       </div>
