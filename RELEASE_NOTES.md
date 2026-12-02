@@ -1,5 +1,107 @@
 # Release Notes — EG Smart GRID
 
+## December 2026 · Version 1, build 48 — 02 Dec 2026 (Royal Sundaram RTO mapping)
+
+Data-only update (replace `data/grid-data.json`, or the single-file page).
+
+- Royal Sundaram Pan-India lines re-mapped to RSA's own RTO master (RSA RTO DB – Jan 2025): Private Car clusters from "TPULR for Private Car", GCV / Misc-D from "TPULR for VGC", PCV 3W Auto (and the PCV SATP city split) from "TPULR for 3W VPCV", Taxi by state ("TPULR for Taxi"), Two-Wheeler from "2W". Old-series RTOs (e.g. UA, legacy BR / MP / UP codes) follow RSA's mapping.
+- Clusters in the November / October grids that RSA's master does not list (WB Darjeeling, Bardhaman, Medinapur; Assam Jorhat-Dibrugarh-Tinsukia; Punjab Amritsar, Jalandhar, Ludhiana for GCV; Durg; Kolhapur MH-09; Varanasi UP65; Srinagar; Ghaziabad / Noida) use the district RTOs.
+- South Royal Sundaram lines unchanged.
+- December V1: 28,712 rates across 34 states.
+
+## December 2026 · Version 1, build 47 — 02 Dec 2026 (Royal Sundaram Private Car Pan-India)
+
+Data-only update (replace `data/grid-data.json`, or the single-file page).
+
+- **Royal Sundaram Private Car** added for all states & UTs outside the South from its Private Car grid (Agency RB Oct-26 V1), same rules as the South lines: Bundle (New car: Maruti, Tata, Mahindra, Hyundai, Toyota, Kia, MG & Skoda by CC; other makes flat), Package and SAOD (Rollover/Renewal, with / without NCB, by CC) shown on OD premium "(OD)", and SATP by fuel and CC from the PC STP grid.
+- Clusters as named by RSA (priority cities such as Mumbai, Delhi NCR, Lucknow, Kolkata; Rest of State; North-East groups); RTO codes listed in every line.
+- South Royal Sundaram lines unchanged.
+- December V1: 28,431 rates across 34 states.
+
+## December 2026 · Version 1, build 46 — 02 Dec 2026 (Royal Sundaram Pan-India)
+
+Data-only update (replace `data/grid-data.json`, or the single-file page).
+
+- **Royal Sundaram** added for all states & UTs outside the South from its November grid (continued for December), every product in the files: GCV 4W Comprehensive (Old = Rollover/Renewal with TP from the GCV STP grid, New vehicle), TATA & Ashok Leyland / Eicher / Other makes, with and without Nil Dep (2% lower), RSA discount limits by region; GCV 3W (non-EV & EV), GCV 4W EV (up to 3500 kg), PCV Auto (Comprehensive & SATP, EV E-Rickshaw), Taxi (Comprehensive old vehicle & SATP by seating / Maruti), Maxi Cab 11–18, Staff Bus above 18 (institution / corporate), School Bus, Agricultural Tractor (GJ, MH, JH, BR, WB, OD), Two-Wheeler Scooter Package & SATP, and EV SATP (Garbage vehicle, Taxi, Two-Wheeler).
+- RTO clusters follow RSA's own cluster names (e.g. Konkan, Mumbai, East UP divisions, Rest of State); RTO codes are listed in every line.
+- New-vehicle GCV above 7,500 kg in UP, Haryana, Chandigarh, Himachal Pradesh, J&K, Ladakh and Uttarakhand is marked "IRDA" by RSA (no grid payout) and is not shown.
+- South Royal Sundaram lines unchanged.
+- December V1: 27,941 rates across 34 states.
+
+## December 2026 · Version 1, build 45 — 02 Dec 2026
+
+Data-only update (replace `data/grid-data.json`, or the single-file page).
+
+- Chola MS and Shriram Private Car Package payouts now show "(OD)" in every state (commission is on OD premium). Values unchanged.
+
+## December 2026 · Version 1, build 44 — 02 Dec 2026 (Universal Sompo Pan-India)
+
+Data-only update (replace `data/grid-data.json`, or the single-file page).
+
+- **Universal Sompo** added for all states from its November grid (continued for December): GCV from CV AG Grid Nov'26 (up to 5 years / more than 5 years, Eicher 2% lower); Agri-Tractor, Private Car and Misc-D (Crane/Excavator, Backhoe loader) from the June-26 grids that continue unchanged. Same rules as the South lines. Insurer RTO groups used: Mumbai / ROM-1 / ROM-2, UP-1 / UP-2 / UP-3, Delhi NCR, Chandigarh Tricity, RJ-1 / RJ-2 / RJ-3 (tractor); declined RTOs shown in the remarks.
+- South Universal Sompo lines unchanged.
+- December V1: 24,180 rates across 34 states.
+
+## December 2026 · Version 1, build 43 — 02 Dec 2026 (IFFCO Pan-India)
+
+Data-only update (replace `data/grid-data.json`, or the single-file page).
+
+- **IFFCO** added for all states from the IFFCO Commission Structure (Sep 2026) heat maps, with the same rules as the South: GREEN (preferred) segments in the Comprehensive CV heat map give the Package payout, Green segments in the SATP heat map give the TP payout; RED (non-preferred, base commission) segments are not shown. GVW bands, Taxi (up to 6; 7–10 / 11–18 seats) and Excavators / E-Rickshaw, as in the South. Mumbai RTOs (IFFCO list) shown separately from the rest of Maharashtra; North-East states (excluding Assam) have TP only (no Comprehensive heat map column); Rajasthan GVW 12000–20000 restricted as per IFFCO.
+- South IFFCO lines unchanged (TN special approval continues).
+- December V1: 23,358 rates across 34 states.
+
+## December 2026 · Version 1, build 42 — 02 Dec 2026 (New India & Oriental Pan-India)
+
+Data-only update (replace `data/grid-data.json`, or the single-file page).
+
+- **New India and Oriental** commission now applies Pan-India: the same lines as the South are shown in every state & UT. New India TN School Bus stays a TN-only special approval (continued for December); other states show the general School Bus line.
+- **Liberty Private Car approval grid for TN and KA** continues from November (Package & SAOD As per System, SATP lines).
+- December V1: 23,127 rates across 34 states.
+
+## December 2026 · Version 1, build 41 — 02 Dec 2026 (Pan-India: 7 more insurers)
+
+Data-only update (replace `data/grid-data.json`, or the single-file page).
+
+- **Added for all states & UTs** from the December EG GRID files: TATA AIG (Pan-India V4; West Bengal from South & WB V4.1), National (Q3 FY26-27), United India (Nov-26 circular), SBI, Liberty, Chola MS and IndusInd (Reliance) (V2).
+- **South changes (December):**
+  - IndusInd (Reliance): December GRID applied — GCV up to 3500, Flat Bed, Misc-D, PCV Auto & Taxi, Private Car and Two-Wheeler payout decreased. School Bus kept at the 01-12-2026 revised payout in all four states.
+  - SBI: December GRID applied (LCV up to 3500, PCV Auto, Private Car SATP, Two-Wheeler revised; Tata 3.0T–3.5T added). Misc-D stays removed in TN and AP-TS.
+  - Liberty: South unchanged (TN/KA Private Car approval grid continues — see build 42).
+  - TATA AIG, National, United India and Chola MS: South unchanged (same payouts; TATA AIG TN School Bus and Private Car approvals continue).
+- Pay checked against each file's Rec with the EG margin; 10 Pay cells corrected to the margin rule (TATA AIG Assam/J&K TW, IndusInd MP scooter bundle).
+- Taxi lines placed by seating: "Above 6 seats / Maxi / Big taxi" only under Taxi & Stage Bus (More than 6-seats).
+- "What's changed" banner updated. December V1: 20,543 rates across 34 states.
+
+## December 2026 · Version 1, build 40 — 01 Dec 2026 (ICICI Pan-India)
+
+Data-only update (replace `data/grid-data.json`, or the single-file page).
+
+- **ICICI commercial vehicles — all states & UTs** from ICICI's November CV GRID (CV_Comp, CV_AOTP, CC sheets) with the December changes applied (Guwahati, Patna, NCR, Mumbai, Pune, Bhubaneswar, Cuttack, Kolkata, Haryana, UP-West and the three new council calls for Delhi NCR, Haryana and UP). 795 lines across 30 states & UTs.
+- Same method as the South ICICI lines: EG margin (commercial Rec − 4), TP only where ICICI gives an AOTP payout, council calls as their own lines, Bharat Benz declined, garbage van (CV Note 9) in every state except Delhi NCR.
+- South ICICI lines unchanged (TN, KL, KA, AP-TS special approvals continue).
+- "What's changed" banner: Pan-India entry now lists ICICI.
+- December V1: 8,579 rates across 34 states.
+
+## December 2026 · Version 1, build 39 — 01 Dec 2026 (Pan-India GRID)
+
+Replace the whole kit this time: `assets/app.js` (Option B) and the page template changed as well as the data.
+
+- **GRID now covers all 34 states & UTs** (state dropdown keeps Tamil Nadu, Kerala, Karnataka, AP & Telangana first, then A–Z). November and October versions still show their original 4 states.
+- **Magma — all states & UTs** from the December Comprehensive (>3 to ≤5 lakh) and SATP (≤2 lakh) grids, same rules as the South (blocked RTOs MP49, MP20, MP21, MP22 removed; clusters split by state). 2,093 lines.
+- **Shriram — all states** from the December broker grid and 2W grid (New Business, Rollover 1+1, TW SAOD): Shriram's declined/excluded RTO lists shown in each line, hazardous MCV/HCV lines at PO 5% less, PAN INDIA School Bus and Corporate Bus slabs, Private Car SAOD 15% where no SAOD grid is given. North-East states declined by Shriram (AR, MN, ML, MZ, NL, SK) have no Shriram lines. 1,527 lines.
+- The four South states are unchanged.
+- RTO search (`rto:MH01`) now works for every state.
+- "What's changed" banner: Pan-India entry added.
+- December V1: 7,784 rates across 34 states.
+
+## December 2026 · Version 1, build 38 — 01 Dec 2026 (ICICI December GRID)
+
+Option B: replace `data/grid-data.json` only. Option A: replace the single HTML file.
+
+- **ICICI December GRID received** (Dec'26_Gird_changes.xlsx). All 30 changed lines are outside the GRID states (Haryana, UP, Assam, Bihar, Delhi NCR, Mumbai, Pune, Odisha, Kolkata) — no change for TN, KL, KA or AP-TS. ICICI commercial lines continue as November.
+- ICICI Private Car, Two-Wheeler and PCV Tamil Nadu RTO special approval continued as per November GRID.
+- Version note now reads "Magma, TATA AIG, Shriram, SBI and ICICI updated".
+
 ## December 2026 · Version 1, build 37 — 01 Dec 2026 (IndusInd School Bus)
 
 Option B: replace `data/grid-data.json` only. Option A: replace the single HTML file.

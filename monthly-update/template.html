@@ -2030,6 +2030,8 @@ function __gridDecode(src){
     }
     if (codeRe.test(rtoText)) return true;
     var stateOf = { TN:'TN', PY:'TN', KL:'KL', KA:'KA', AP:'AP-TS', TS:'AP-TS', TG:'AP-TS', MH:'MH' }[st];
+    // pan-India: each state lists its own RTO prefixes (states[i].rto)
+    for (var si = 0; !stateOf && si < states.length; si++){ if ((states[si].rto || []).indexOf(st) !== -1) stateOf = states[si].code; }
     if (stateOf && r.state !== stateOf) return false;
     // blanket coverage: "All RTO(s)", "All TN RTOs", "All TN & PY RTO", "All South State RTOs" ...
     return ALL_RTO_PATTERN.test(rtoText) || /\bALL\b[^|;]*\bRTO/i.test(rtoText);

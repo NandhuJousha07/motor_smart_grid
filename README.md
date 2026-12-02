@@ -2,7 +2,7 @@
 
 **Release:** December 2026 · Version 1 · 01 – 31 December 2026
 **States:** Tamil Nadu, Kerala, Karnataka, Andhra Pradesh & Telangana
-**Rates (December V1):** 4,439 from 23 insurers (TN 1,108 · KL 659 · KA 1,011 · AP-TS 1,661)
+**Rates (December V1):** 28,712 from 23 insurers across 34 states & UTs (TN 1,122 · KL 660 · KA 1,017 · AP-TS 1,664; other states: Magma, Shriram, ICICI CV, TATA AIG, National, United India, New India, Oriental, SBI, Liberty, Chola MS, IndusInd, IFFCO, Universal Sompo and Royal Sundaram)
 **Also inside:** November 2026 Versions 1–2 and October 2026 Versions 1–3, under the "GRID month" selector. Until 30-11-2026 the page opens November Version 2; from 01-12-2026 it opens December Version 1 by itself.
 
 Start here, then follow `DEPLOYMENT_GUIDE.md`.
